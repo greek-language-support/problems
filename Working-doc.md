@@ -379,8 +379,8 @@ Provide glyphs for a font to publish the [code charts](https://www.unicode.org/c
 [https\://www\.unicode.org/charts/fonts.html](https://www.unicode.org/charts/fonts.html)
 
 - Noto:  
-  - na tsekaroume/allaksoume to elliniko erwtimatiko  
-  - na prosthesoume tin apostrofo Sans/Serif  
+  - check / fix / replace Greek question mark
+  - add Greek apostrophe in both Sans and Serif  
   - [https\://github.com/notofonts/latin-greek-cyrillic](https://github.com/notofonts/latin-greek-cyrillic)  
   -   
 -   
